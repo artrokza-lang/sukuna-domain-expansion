@@ -201,8 +201,6 @@ Vary your attacks, because Mahoraga adapts to repeated techniques.
 
 #### Domain Expansion
 
-![Domain Expansion gesture](guide_assets/domain.png)
-
 1. Perform the hand seal.
 2. Wait for the red background.
 3. Say **Domain expansion**.
@@ -211,7 +209,6 @@ In full-body mode, the hand seal is simplified.
 
 #### Ashura
 
-![Ashura gesture](guide_assets/ashura.png)
 
 1. Say **Open**.
 2. Turn your torso slightly sideways.
@@ -469,7 +466,6 @@ PyTorchやTensorFlowを使用せず、学習アルゴリズムを実装してい
 
 ### 領域展開
 
-![領域展開](guide_assets/domain.png)
 
 1. 手で印を結びます。
 2. 赤い背景が現れるまで待ちます。
@@ -479,7 +475,6 @@ PyTorchやTensorFlowを使用せず、学習アルゴリズムを実装してい
 
 ### 炎の矢
 
-![炎の矢](guide_assets/ashura.png)
 
 1. 「開」と言います。
 2. 身体を少し横に向けます。
@@ -735,8 +730,6 @@ Sukuna Fight — экспериментальная AR-игра, вдохнов�
 
 ### Расширение территории
 
-![Печать расширения территории](guide_assets/domain.png)
-
 1. Сложите печать руками.
 2. Дождитесь появления красного фона.
 3. Произнесите «Расширение территории».
@@ -744,8 +737,6 @@ Sukuna Fight — экспериментальная AR-игра, вдохнов�
 В режиме полного роста используется упрощённая печать.
 
 ### Стрела Ашуры
-
-![Стрела Ашуры](guide_assets/ashura.png)
 
 1. Произнесите «Отворись».
 2. Слегка поверните корпус боком.
