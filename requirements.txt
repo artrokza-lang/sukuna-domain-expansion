@@ -4,3 +4,5 @@ numpy
 vosk
 pyaudio
 rapidfuzz
+Pillow>=9.2
+pygame>=2.5

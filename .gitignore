@@ -1,11 +1,9 @@
-# Виртуальное окружение
-venv/
 __pycache__/
-*.pyc
-
-# Модель Vosk
-vosk-model-small-ru-0.22/
-
-# Системные файлы
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+mask_profiles.json
 .DS_Store
 Thumbs.db
